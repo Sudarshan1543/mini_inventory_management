@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Inventory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>📦 Smart Inventory</h1>
+
+    <!-- Form -->
+    <div class="form">
+      <input type="text" id="name" placeholder="Product Name">
+      <input type="number" id="quantity" placeholder="Quantity">
+      <input type="number" id="price" placeholder="Price">
+      <button onclick="addItem()">Add Item</button>
+    </div>
+
+    <!-- Search -->
+    <input type="text" id="search" placeholder="🔍 Search product..." onkeyup="searchItem()">
+
+    <!-- Table -->
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Total</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="inventoryList"></tbody>
+      </table>
+    </div>
+
+    <h2 id="grandTotal">Grand Total: ₹0</h2>
+
+  </div>
+
+  <script src="script.js"></script>
+  <footer>
+  <p>© 2026 Created by Sudarshan</p>
+</footer>
+</body>
+</html>
