@@ -1,3 +1,5 @@
+alert("JS is working ✅");
+
 let inventory = JSON.parse(localStorage.getItem("inventory")) || [];
 
 function saveData() {
@@ -89,6 +91,3 @@ function searchItem() {
 
 displayItems();
 
-<footer>
-  <p>🚀 Designed & Developed by <strong>Sudarshan</strong></p>
-</footer>
